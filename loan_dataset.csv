@@ -1,0 +1,151 @@
+Loan_ID,Gender,Married,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Loan_Status
+LP0001,Male,Yes,Not Graduate,Yes,8814,2286,427,180,0,N
+LP0002,Male,Yes,Graduate,Yes,9123,8279,358,180,0,N
+LP0003,Male,No,Not Graduate,Yes,6731,6924,224,300,0,Y
+LP0004,Female,Yes,Graduate,No,4669,5881,483,300,1,Y
+LP0005,Female,Yes,Not Graduate,Yes,19589,4803,474,300,0,Y
+LP0006,Male,Yes,Not Graduate,Yes,9128,1654,244,300,1,Y
+LP0007,Female,Yes,Not Graduate,No,8365,4374,409,180,0,Y
+LP0008,Male,No,Not Graduate,No,22471,9125,162,300,0,Y
+LP0009,Male,No,Not Graduate,No,3668,3456,340,300,0,N
+LP0010,Female,No,Graduate,No,6075,4040,431,300,1,N
+LP0011,Female,Yes,Graduate,No,4478,771,490,180,0,Y
+LP0012,Female,Yes,Not Graduate,No,21026,7668,320,300,0,Y
+LP0013,Female,No,Graduate,No,15746,2591,282,180,1,Y
+LP0014,Male,Yes,Not Graduate,Yes,6508,6126,440,240,0,N
+LP0015,Female,Yes,Graduate,No,11576,3923,79,240,0,Y
+LP0016,Female,Yes,Graduate,Yes,23118,7787,331,240,1,Y
+LP0017,Female,Yes,Graduate,No,14574,6118,274,360,0,Y
+LP0018,Male,Yes,Not Graduate,Yes,20777,9075,167,240,0,Y
+LP0019,Male,Yes,Graduate,Yes,12327,1160,313,240,1,Y
+LP0020,Female,Yes,Graduate,No,9462,7749,463,360,0,Y
+LP0021,Male,No,Not Graduate,No,14970,7651,492,180,0,Y
+LP0022,Female,No,Graduate,Yes,7778,3116,324,360,0,N
+LP0023,Male,No,Not Graduate,Yes,3970,7260,463,180,0,Y
+LP0024,Male,Yes,Graduate,No,17413,7886,159,360,0,Y
+LP0025,Female,Yes,Not Graduate,No,16409,4673,266,360,0,Y
+LP0026,Female,Yes,Graduate,Yes,11776,936,75,360,0,Y
+LP0027,Male,Yes,Graduate,Yes,23625,3853,256,180,0,Y
+LP0028,Male,No,Not Graduate,No,8193,5147,172,300,1,Y
+LP0029,Male,No,Not Graduate,No,3877,152,284,180,0,Y
+LP0030,Female,Yes,Not Graduate,Yes,9504,6054,195,240,1,Y
+LP0031,Female,Yes,Not Graduate,Yes,5900,4333,109,180,0,N
+LP0032,Female,Yes,Not Graduate,Yes,24027,4325,308,360,1,Y
+LP0033,Male,Yes,Not Graduate,No,2944,58,220,240,1,Y
+LP0034,Female,No,Graduate,Yes,3965,2442,329,180,1,Y
+LP0035,Male,No,Graduate,Yes,11601,5974,457,180,1,Y
+LP0036,Male,Yes,Not Graduate,No,21837,2532,171,240,0,N
+LP0037,Male,Yes,Not Graduate,No,23451,4065,186,240,0,N
+LP0038,Male,No,Graduate,Yes,16583,5728,206,240,0,Y
+LP0039,Male,No,Not Graduate,No,3774,4573,229,360,1,Y
+LP0040,Male,Yes,Not Graduate,Yes,20524,4349,69,180,1,Y
+LP0041,Female,No,Not Graduate,Yes,14122,9446,147,300,0,N
+LP0042,Male,Yes,Not Graduate,No,3792,5409,369,300,0,N
+LP0043,Female,No,Not Graduate,No,24346,4844,333,240,0,N
+LP0044,Female,Yes,Not Graduate,No,19454,6,205,300,0,N
+LP0045,Female,No,Not Graduate,No,23638,3501,311,360,0,Y
+LP0046,Female,No,Graduate,Yes,23546,5085,165,240,0,Y
+LP0047,Male,Yes,Not Graduate,Yes,16423,6790,372,240,1,N
+LP0048,Female,Yes,Graduate,Yes,4992,6965,162,240,1,Y
+LP0049,Male,Yes,Graduate,No,5869,7612,391,300,1,N
+LP0050,Female,Yes,Not Graduate,No,9993,4050,480,300,1,Y
+LP0051,Female,No,Graduate,No,9183,4451,221,300,0,Y
+LP0052,Male,Yes,Not Graduate,Yes,24647,3505,82,360,1,Y
+LP0053,Female,No,Not Graduate,Yes,8277,6883,249,180,1,Y
+LP0054,Female,Yes,Not Graduate,No,14279,6865,325,240,1,Y
+LP0055,Male,No,Not Graduate,No,2451,6371,222,360,0,N
+LP0056,Male,Yes,Not Graduate,Yes,4250,7022,119,360,0,Y
+LP0057,Female,No,Not Graduate,Yes,16399,5355,222,360,1,Y
+LP0058,Female,No,Graduate,No,2135,8837,76,300,0,Y
+LP0059,Male,Yes,Graduate,Yes,2167,2496,172,240,1,Y
+LP0060,Male,No,Not Graduate,No,6998,9926,360,180,0,N
+LP0061,Male,Yes,Not Graduate,No,14497,3249,88,240,0,N
+LP0062,Male,Yes,Not Graduate,No,23176,6071,85,300,0,N
+LP0063,Female,Yes,Not Graduate,No,22326,7532,412,240,1,Y
+LP0064,Female,No,Not Graduate,No,20914,4397,215,240,0,N
+LP0065,Female,Yes,Not Graduate,No,12523,470,303,300,0,N
+LP0066,Male,No,Not Graduate,No,10663,9767,409,300,0,Y
+LP0067,Male,Yes,Not Graduate,No,19692,3937,403,360,1,N
+LP0068,Male,Yes,Not Graduate,Yes,14751,3986,206,300,1,Y
+LP0069,Female,No,Not Graduate,No,24531,7434,188,300,1,Y
+LP0070,Male,Yes,Graduate,No,5417,8779,440,240,0,Y
+LP0071,Female,No,Not Graduate,Yes,7860,4853,166,300,0,N
+LP0072,Male,Yes,Not Graduate,Yes,3286,9066,199,240,1,Y
+LP0073,Male,Yes,Not Graduate,No,17186,7216,224,240,0,N
+LP0074,Female,Yes,Graduate,No,17613,1213,345,180,0,Y
+LP0075,Female,Yes,Graduate,Yes,19786,6818,360,240,1,N
+LP0076,Female,No,Not Graduate,No,20132,986,362,180,0,Y
+LP0077,Female,Yes,Graduate,Yes,7195,9043,88,240,0,N
+LP0078,Female,No,Not Graduate,Yes,9085,4720,411,300,1,Y
+LP0079,Male,No,Graduate,No,5260,8922,165,240,1,Y
+LP0080,Male,Yes,Graduate,Yes,11579,9749,433,300,1,Y
+LP0081,Female,No,Not Graduate,No,17899,8847,302,360,0,Y
+LP0082,Female,No,Not Graduate,Yes,4492,3750,395,180,1,Y
+LP0083,Male,No,Not Graduate,No,7447,9590,273,360,0,N
+LP0084,Female,No,Not Graduate,No,23458,1713,489,240,1,N
+LP0085,Female,No,Not Graduate,Yes,16403,1442,211,300,1,Y
+LP0086,Male,No,Graduate,No,15041,888,146,300,1,Y
+LP0087,Female,Yes,Graduate,No,19496,2146,197,360,1,Y
+LP0088,Male,Yes,Graduate,Yes,11682,9024,57,360,0,Y
+LP0089,Male,No,Graduate,Yes,17830,4781,310,300,1,Y
+LP0090,Female,No,Graduate,No,19563,2369,246,240,0,Y
+LP0091,Female,No,Not Graduate,No,1584,4634,421,300,1,Y
+LP0092,Female,No,Not Graduate,No,19585,8903,243,360,1,Y
+LP0093,Male,Yes,Not Graduate,Yes,14960,715,212,360,1,Y
+LP0094,Female,Yes,Not Graduate,Yes,5636,8229,352,300,0,N
+LP0095,Male,No,Graduate,Yes,14934,2529,88,360,1,Y
+LP0096,Female,No,Graduate,No,23597,8742,244,300,1,Y
+LP0097,Male,Yes,Graduate,No,8954,1480,272,180,0,N
+LP0098,Male,No,Graduate,Yes,12129,919,200,300,1,Y
+LP0099,Female,Yes,Graduate,No,20044,2950,137,240,0,N
+LP0100,Male,No,Graduate,Yes,16610,4161,285,300,0,N
+LP0101,Female,Yes,Graduate,No,12823,9626,203,360,1,Y
+LP0102,Female,No,Graduate,No,17333,1747,171,360,1,Y
+LP0103,Female,No,Graduate,No,10494,132,339,180,1,Y
+LP0104,Female,Yes,Not Graduate,Yes,22360,3115,367,300,0,Y
+LP0105,Male,No,Not Graduate,Yes,20491,5977,424,240,0,N
+LP0106,Female,No,Graduate,Yes,5830,8837,498,300,1,Y
+LP0107,Female,No,Not Graduate,No,5273,7673,88,240,0,N
+LP0108,Female,Yes,Not Graduate,Yes,10165,8791,113,360,1,Y
+LP0109,Female,No,Not Graduate,Yes,23613,3830,291,180,1,Y
+LP0110,Male,Yes,Not Graduate,No,22774,6689,109,240,0,Y
+LP0111,Female,No,Graduate,Yes,9193,8807,119,360,1,Y
+LP0112,Female,No,Graduate,No,22960,1622,476,360,1,N
+LP0113,Male,No,Graduate,No,16071,3868,487,300,0,N
+LP0114,Female,Yes,Not Graduate,No,7719,2001,484,360,0,Y
+LP0115,Male,Yes,Not Graduate,Yes,5626,9250,155,180,0,Y
+LP0116,Male,No,Graduate,Yes,10585,2370,116,300,0,Y
+LP0117,Male,Yes,Graduate,No,9296,9647,215,180,0,N
+LP0118,Male,Yes,Not Graduate,Yes,3582,7802,279,300,0,N
+LP0119,Male,Yes,Not Graduate,No,22580,510,81,360,1,Y
+LP0120,Female,Yes,Not Graduate,No,3908,1323,214,240,0,Y
+LP0121,Female,No,Not Graduate,No,16367,8282,359,360,0,Y
+LP0122,Male,No,Not Graduate,Yes,15059,5553,473,360,1,N
+LP0123,Male,No,Not Graduate,No,23294,4176,241,240,1,Y
+LP0124,Male,Yes,Graduate,Yes,15651,1582,431,300,0,Y
+LP0125,Female,Yes,Not Graduate,No,23301,6929,494,180,1,N
+LP0126,Female,Yes,Graduate,Yes,23019,7900,164,180,1,Y
+LP0127,Female,Yes,Not Graduate,Yes,15561,9190,442,180,1,Y
+LP0128,Male,No,Not Graduate,No,13002,100,142,240,1,Y
+LP0129,Male,Yes,Graduate,Yes,18882,3524,242,360,1,Y
+LP0130,Female,Yes,Not Graduate,No,12129,9299,355,180,0,Y
+LP0131,Male,Yes,Graduate,No,16019,6947,298,360,1,Y
+LP0132,Female,Yes,Graduate,No,15587,1816,195,360,1,Y
+LP0133,Male,Yes,Not Graduate,Yes,1751,3349,204,240,0,N
+LP0134,Female,No,Graduate,Yes,17798,7055,139,240,1,Y
+LP0135,Male,No,Graduate,No,2886,7147,59,360,0,N
+LP0136,Female,No,Not Graduate,No,5274,6636,60,300,0,N
+LP0137,Female,Yes,Not Graduate,Yes,9472,7138,351,360,0,N
+LP0138,Female,No,Graduate,No,7009,1251,311,180,0,N
+LP0139,Female,Yes,Graduate,Yes,6298,4193,151,240,0,Y
+LP0140,Male,No,Not Graduate,No,23819,9248,379,300,1,Y
+LP0141,Female,Yes,Not Graduate,No,22189,4961,457,300,0,N
+LP0142,Male,No,Not Graduate,No,2732,932,238,300,0,Y
+LP0143,Female,No,Graduate,No,20232,3084,214,360,0,Y
+LP0144,Female,Yes,Not Graduate,Yes,18033,2827,70,240,1,Y
+LP0145,Female,Yes,Not Graduate,No,10769,6347,259,300,0,N
+LP0146,Male,No,Graduate,No,10810,4128,420,240,1,Y
+LP0147,Male,No,Not Graduate,No,5725,9749,412,180,1,N
+LP0148,Female,Yes,Graduate,No,18162,5928,59,300,1,Y
+LP0149,Male,Yes,Not Graduate,No,7791,3711,120,240,0,N
+LP0150,Male,Yes,Not Graduate,Yes,21070,6172,128,240,0,Y
